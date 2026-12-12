@@ -9,4 +9,3 @@ Sessions completed: 2
 string
 number
 boolean
-PS C:\Users\user\Desktop\10X\hw02-profile> 
